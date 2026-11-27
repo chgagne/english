@@ -5,13 +5,12 @@ nav: students
 ---
 
 
-## Ph.D. <span class="cpt">(14)</span>
+## Ph.D. <span class="cpt">(13)</span>
 {: #phd}
 <!-- cv-section: supervision/doctorat-en-cours -->
 
 - **Nizar El Ghazal**, Electrical Engineering
 - **Olivier Bussière**, Computer Science (cosupervisor: [Bobin Wang](https://www.fsg.ulaval.ca/corps-professoral/bobin-wang))
-- **Mathis Rezzouk**, Electrical Engineering (supervisor: [Flavie Lavoie-Cardinal](https://www.flc-lab.com/))
 - **Arian Yavari**, Computer Science (supervisor: [Jiayi Hong](https://jiayihong.info/))
 - **Rose Nayoung Kwon**, Computer Science
 - **Meryam Chaieb**, Computer Science (supervisor: [Bobin Wang](https://www.fsg.ulaval.ca/corps-professoral/bobin-wang))

@@ -65,6 +65,7 @@ My research interests lie on the elaboration of methods for machine learning and
 ## Previous Appointments
 <!-- cv-section: organisation-evenements, comites/internationaux, comites/nationaux, comites/redaction, comites/programme, service-collectivite -->
 
+- Co-lead, [Atelier prospectif – Les nouvelles frontières de la recherche](https://www.ulaval.ca/calendrier-ulaval/atelier-prospectif-les-nouvelles-frontieres-de-la-recherche), Forum sur l'intelligence artificielle, Université Laval <span class="an">2026</span> <!-- cv: atelier-forum-ia-2026 -->
 - Co-organizer, [Rendez-vous IA Québec](https://rdviaqc.com) <span class="an">2018–2023</span> <!-- cv: rviaq -->
 - Executive Board, [ACM SIGEVO](http://sig.sigevo.org/index.html) <span class="an">2017–2023</span> <!-- cv: sigevo-exec -->
 - Co-organizer, [Interactive Labeling and Data Augmentation for Vision](https://ildav-workshop.github.io/), [ICCV](http://iccv2021.thecvf.com/) workshop <span class="an">2021</span> <!-- cv: ildav-iccv2021 -->
